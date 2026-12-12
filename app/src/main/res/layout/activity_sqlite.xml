@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F8FAFC">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Работа с базой данных SQLite в Android"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#1E3A8A"
+        android:paddingBottom="10dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingBottom="10dp">
+
+        <EditText
+            android:id="@+id/field1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Field 1 (Поле 1)"
+            android:inputType="text"
+            android:padding="10dp"
+            android:background="#FFFFFF" />
+
+        <EditText
+            android:id="@+id/field2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:hint="Field 2 (Поле 2)"
+            android:inputType="text"
+            android:padding="10dp"
+            android:background="#FFFFFF" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/dbResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="top|start"
+        android:hint="Data (Записи базы данных)"
+        android:focusable="false"
+        android:clickable="false"
+        android:background="#EFF6FF"
+        android:padding="12dp"
+        android:textColor="#0F172A"
+        android:textSize="14sp"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnInsert"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:onClick="insertIntoDatabase"
+            android:backgroundTint="#2563EB"
+            android:textColor="#FFFFFF"
+            android:text="Ввод данных" />
+
+        <Button
+            android:id="@+id/btnRead"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:onClick="readDatabase"
+            android:backgroundTint="#059669"
+            android:textColor="#FFFFFF"
+            android:text="Вывод данных" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:onClick="deleteDatabase"
+            android:backgroundTint="#DC2626"
+            android:textColor="#FFFFFF"
+            android:text="Delete" />
+    </LinearLayout>
+</LinearLayout>
